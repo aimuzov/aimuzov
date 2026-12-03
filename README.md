@@ -97,6 +97,10 @@
 	</tr>
 </table>
 
+## Messaging
+
+<a href="https://github.com/aimuzov/chatmeld">Chatmeld</a> — TypeScript SDK for Telegram, MAX, WhatsApp, VK and Instagram. Send messages and attachments, read history and download media.
+
 ## lazyvimx
 
 <p>A Neovim distribution in its own <a href="https://github.com/lazyvimx">lazyvimx</a> organization. Its docs site runs on the same server and stack as the projects above.</p>
