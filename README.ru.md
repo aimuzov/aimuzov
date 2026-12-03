@@ -97,6 +97,10 @@
 	</tr>
 </table>
 
+## Мессенджеры
+
+<a href="https://github.com/aimuzov/chatmeld">Chatmeld</a> — TypeScript SDK для Telegram, MAX, WhatsApp, ВК и Instagram. Отправка сообщений и вложений, чтение истории и скачивание медиа.
+
 ## lazyvimx
 
 <p>Дистрибутив Neovim в своей организации <a href="https://github.com/lazyvimx">lazyvimx</a>. Сайт документации живёт на том же сервере и стеке, что и проекты выше.</p>
