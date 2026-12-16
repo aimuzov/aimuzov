@@ -6,7 +6,6 @@
 	],
 	"hidden": [
 		".github",
-		"agent-skills",
 		"aimuzov",
 		"binsight.fish",
 		"catppuccin-barista.nvim",
